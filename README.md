@@ -16,11 +16,11 @@
 <img src="https://media.giphy.com/media/TEnXkcsHrP4YedChhA/giphy.gif" width="200" height="200" frameBorder="0" class="giphy-embed" allowFullScreen></img></p>
 
 - I'm a passionate student deeply involved in **iOS Development** and **AI**. I love blending logic with creativity to build innovative applications that matter.
-- 🏆 **Major Flex**: Officially an **Apple WWDC26 Winner**! Built my award-winning iOS app **BlinkBreak** for the challenge. 🍎
-- 🎓 **Education**: Pursuing B.Tech in Computer Science (AI Specialization) at Parul University. Also cleared the qualifier round for Google India's **The Big Code 2026**.
-- 🔭 **Currently Working On**:
+- 🏆 **Major Flex**: Officially an **Apple WWDC26 Swift Student Challenge Winner**! Built my award-winning iOS app [*BlinkBreak*](https://github.com/Praneelpandey/BlinkBreaknew) for the challenge. 🍎
+- 🎓 **Education**: Pursuing B.Tech in Computer Science at Parul University. Also cleared the qualifier round for Google India's **The Big Code 2026**.
+- 🔭 **Currently Worked On**:
   - **Neurolens**: An AI-powered text summarizer using the Gemini API.
-  - **PU Pulse**: A prototype food delivery platform built with Google AI Studio and Firebase.
+  - **PU Pulse**: A prototype food delivery platform built for our college with Google AI Studio and Firebase.
 - 🌱 **Communities**: Active member of the Swift Coding Club & AWS Cloud Club.
 - 🎬 **Content Creation**: Running my channel **[Editromation](https://youtube.com/@UCTyQjLfKtdkq6i-KQpkKMaA)** for high-quality video edits.
 - 🚀 **Goal**: Building seamless iOS and Full-Stack experiences!
