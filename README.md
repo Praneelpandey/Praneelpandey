@@ -3,7 +3,7 @@
   # Hi there, I'm Praneel Pandey! 👋
 
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=1000&color=3399FF&center=true&vCenter=true&width=435&lines=Swift+Student+Challenge+'26+Winner;B.Tech+CS+(AI)+@+Parul+University;iOS+Developer;Video+Editing+Enthusiast" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=1000&color=3399FF&center=true&vCenter=true&width=435&lines=Apple+WWDC26+Winner;B.Tech+CS+(AI)+@+Parul+University;iOS+Developer;Video+Editing+Enthusiast" alt="Typing SVG" />
   </a>
 
   <br/>
@@ -32,7 +32,7 @@
 
 I'm a **B.Tech Computer Science student specializing in AI** at Parul University, passionate about blending logic with creativity. I'm currently deep-diving into **iOS development**, **web technologies**, and AI integrations.
 
-- 🏆 **Recent Achievements:** Winner of the **Apple Swift Student Challenge 2026** and cleared the qualifier round for Google India's **The Big Code 2026**.
+- 🏆 **Recent Achievements:** **Apple WWDC26 Winner** (Swift Student Challenge), and cleared the qualifier round for Google India's **The Big Code 2026**.
 - 🔭 **Projects I'm Working On:**
   - **BlinkBreak:** An iOS app designed and built for the Swift Student Challenge.
   - **PU Pulse:** A prototype food delivery website powered by Google AI Studio and Firebase.
