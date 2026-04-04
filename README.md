@@ -3,7 +3,7 @@
   # Hi there, I'm Praneel Pandey! 👋
 
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=1000&color=3399FF&center=true&vCenter=true&width=435&lines=Apple+WWDC26+Winner;B.Tech+CS+(AI)+@+Parul+University;iOS+Developer;Video+Editing+Enthusiast" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=1000&color=3399FF&center=true&vCenter=true&width=435&lines=Apple+WWDC26+Winner;B.Tech+CS+(AI);iOS+Developer;" alt="Typing SVG" />
   </a>
 
   <br/>
