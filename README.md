@@ -17,7 +17,7 @@
 
 - I'm a passionate student deeply involved in **iOS Development** and **AI**. I love blending logic with creativity to build innovative applications that matter.
 - 🏆 **Major Flex**: Officially an **Apple WWDC26 Swift Student Challenge Winner**! Built my award-winning iOS app [*BlinkBreak*](https://github.com/Praneelpandey/BlinkBreak-WWDC26.git) for the challenge. 🍎
-- 🎓 **Education**: Pursuing B.Tech in Computer Science at Parul University. Also cleared the qualifier round for Google India's **The Big Code 2026**.
+- 🎓 **Education**: Currently a 1st year B.Tech student pursuing Computer Science at Parul University. Also cleared the qualifier round for Google India's **The Big Code 2026**.
 - 🔭 **Currently Worked On**:
   - **Neurolens**: An AI-powered text summarizer using the Gemini API.
   - **PU Pulse**: A prototype food delivery platform built for our college with Google AI Studio and Firebase.
