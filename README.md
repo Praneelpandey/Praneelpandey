@@ -22,7 +22,6 @@
   - **Neurolens**: An AI-powered text summarizer using the Gemini API.
   - **PU Pulse**: A prototype food delivery platform built for our college with Google AI Studio and Firebase.
 - 🌱 **Communities**: Active member of the Swift Coding Club & AWS Cloud Club.
-- 🎬 **Content Creation**: Running my channel **[Editromation](https://youtube.com/@UCTyQjLfKtdkq6i-KQpkKMaA)** for high-quality video edits.
 - 🚀 **Goal**: Building seamless iOS and Full-Stack experiences!
 
 <br>
