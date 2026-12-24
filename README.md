@@ -1,82 +1,76 @@
-<p align="center">
-  <img src="https://raw.githubusercontent.com/rodrigograca31/rodrigograca31/master/matrix.svg"/>
-</p>
-<br>
-<br>
-<h1 align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=30&duration=2800&pause=1200&color=F54A2A&center=true&vCenter=true&width=800&lines=Hey+I'm+Praneel+Pandey!+👋;🏆+Apple+WWDC26+Winner+🏆;Swift+Student+Challenge+Scholar;B.Tech+CS+(AI)+@+Parul+University;iOS+%26+Web+Developer"/>
-</h1>
-<br>
+<p align="center"><img src="assets/hero.svg" width="100%" alt="Praneel Pandey. Apple WWDC26 Swift Student Challenge winner, one of 350 worldwide."></p>
 
-<h3 align="center">🏆 Proud Winner of the Apple Swift Student Challenge (WWDC26) 🏆</h3>
-
-## 🎯 **About Me:**
-
-<p align='center'>
-<img src="https://media.giphy.com/media/TEnXkcsHrP4YedChhA/giphy.gif" width="200" height="200" frameBorder="0" class="giphy-embed" allowFullScreen></img></p>
-
-- I'm a passionate student deeply involved in **iOS Development** and **AI**. I love blending logic with creativity to build innovative applications that matter.
-- 🏆 **Major Flex**: Officially an **Apple WWDC26 Swift Student Challenge Winner**! Built my award-winning iOS app [*BlinkBreak*](https://github.com/Praneelpandey/BlinkBreak-WWDC26.git) for the challenge. 🍎
-- 🎓 **Education**: Currently a 2nd year B.Tech student pursuing Computer Science at Parul University. Also cleared the qualifier round for Google India's **The Big Code 2026**.
-- 🔭 **Currently Worked On**:
-  - **Neurolens**: An AI-powered text summarizer using the Gemini API.
-  - **PU Pulse**: A prototype food delivery platform built for our college with Google AI Studio and Firebase.
-- 🌱 **Communities**: Active member of the Swift Coding Club & AWS Cloud Club.
-- 🚀 **Goal**: Building seamless iOS and Full-Stack experiences!
-
-<br>
-
-Email Me 👉 ✉️  **ppraneel.pandey@gmail.com** For Collaboration/Project or Anything Else. 😊😊
-
-![Profile Views](https://komarev.com/ghpvc/?username=Praneelpandey&label=Profile%20views&color=F54A2A&style=flat)
-
-## 🌐 Socials:
-[[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://www.instagram.com/praneel_pandey)][[![LinkedIn](https://img.shields.io/badge/-LinkedIn-0D47A1?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/praneel-pandey)][[![GitHub](https://img.shields.io/badge/-GitHub-000000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Praneelpandey)][[![Discord](https://img.shields.io/badge/Discord-%235865F2.svg?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/praneelpandey6059)][[![YouTube](https://img.shields.io/badge/YouTube-%23FF0000.svg?style=for-the-badge&logo=YouTube&logoColor=white)](https://youtube.com/@UCTyQjLfKtdkq6i-KQpkKMaA)][[![Email](https://img.shields.io/badge/-Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ppraneel.pandey@gmail.com)]
-
-
-# 💻 Tech Stack:
-
-![Swift](https://img.shields.io/badge/swift-F54A2A?style=for-the-badge&logo=swift&logoColor=white) ![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-a08021?style=for-the-badge&logo=firebase&logoColor=ffcd34) ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white) ![Google AI Studio](https://img.shields.io/badge/Google_AI_Studio-4285F4?style=for-the-badge&logo=google&logoColor=white) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white) ![Netlify](https://img.shields.io/badge/netlify-%23000000.svg?style=for-the-badge&logo=netlify&logoColor=#00C7B7)
-
-# 📊 GitHub Stats:
-<img src="https://media.giphy.com/media/K5kfQExKk731K/giphy.gif" width="300px" height="400" align="right" alt=""> 
-<img width=300 align="" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Praneelpandey&hide=HTML&langs_count=8&layout=compact&theme=react&border_radius=10&size_weight=0.5&count_weight=0.5" alt="top langs" />
-
-![](https://nirzak-streak-stats.vercel.app/?user=Praneelpandey&theme=dark&hide_border=false)<br/>
-
-## 🏆 GitHub Trophies
-
-![](https://github-profile-trophy.vercel.app/?username=Praneelpandey&theme=juicyfresh&no-frame=false&no-bg=true&margin-w=4)
-
-### ✍️ Random Dev Quote
-
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=dark)
-
-----
-
-## 📊 GitHub Activity
+I'm a second-year B.Tech CSE (AI) student at Parul University in Vadodara, India. I build native iOS apps, cross-platform mobile apps and AI systems. I lead the Swift Coding Club, co-organize Swift Vadodara, and work as a mobile app development intern at CrackTier.
 
 <p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Praneelpandey&theme=github_dark" />
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Praneelpandey&theme=github_dark" />
+  <a href="https://www.linkedin.com/in/praneel-pandey"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/links/linkedin-dark.svg"><img src="assets/links/linkedin-light.svg" height="38" alt="LinkedIn"></picture></a>
+  <a href="mailto:ppraneel.pandey@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/links/email-dark.svg"><img src="assets/links/email-light.svg" height="38" alt="Email"></picture></a>
+  <a href="https://huggingface.co/Praneelpandey"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/links/huggingface-dark.svg"><img src="assets/links/huggingface-light.svg" height="38" alt="Hugging Face"></picture></a>
+  <a href="https://www.instagram.com/praneel_pandey"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/links/instagram-dark.svg"><img src="assets/links/instagram-light.svg" height="38" alt="Instagram"></picture></a>
+  <a href="https://youtube.com/channel/UCTyQjLfKtdkq6i-KQpkKMaA"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/links/youtube-dark.svg"><img src="assets/links/youtube-light.svg" height="38" alt="YouTube"></picture></a>
 </p>
+
+<p align="center"><img src="https://komarev.com/ghpvc/?username=Praneelpandey&label=Profile%20views&color=e2432a&style=flat-square" alt="Profile view count"></p>
+
+## My 2026
+
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/year-dark.svg"><img src="assets/year-light.svg" width="100%" alt="February: built BlinkBreak. March: won the WWDC26 Swift Student Challenge. June: spoke on stage at the Swift Mumbai watch party. July: visited the Apple Developer Center in Bengaluru and built BlinkZo at SwiftDidLoad in Delhi. September: reached the Smart India Hackathon nationals."></picture></p>
+
+## The app that won
+
+<p align="center"><a href="https://github.com/Praneelpandey/BlinkBreak-WWDC26"><img src="assets/blinkbreak.svg" width="100%" alt="BlinkBreak, the space shooter you play with your eyes"></a></p>
+
+<a href="https://github.com/Praneelpandey/BlinkBreak-WWDC26"><img align="right" width="21%" src="https://raw.githubusercontent.com/Praneelpandey/BlinkBreak-WWDC26/HEAD/.github/assets/gameplay.gif" alt="BlinkBreak gameplay"></a>
+
+BlinkBreak turns looking around and blinking into an arcade game, to push back against digital eye strain.
+
+- **Look** up or down to steer
+- **Blink** to fire
+- **Tilt** your head to slip into Ghost Mode
+
+It's built with ARKit, SpriteKit and SwiftUI, with no third-party dependencies. You can also play by touch if you'd rather not use the camera.
+
+**[Play the web demo](https://praneelpandey.github.io/blinkbreak-game/)** &nbsp;·&nbsp; **[Read the code](https://github.com/Praneelpandey/BlinkBreak-WWDC26)** &nbsp;·&nbsp; Coming soon to the App Store
+
+<br clear="both">
+
+## More work
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Praneelpandey&theme=github-dark" />
+  <a href="https://github.com/xdbhavik/Manthan-Churning-Ideas-into-Solutions"><img src="assets/cards/manthan.svg" width="49%" alt="Manthan: national ideas to real solutions, across five microservices"></a>
+  <a href="https://github.com/Praneelpandey/BlinkZo"><img src="assets/cards/blinkzo.svg" width="49%" alt="BlinkZo: plans the occasion, checks your fridge, fills the cart, splits the bill"></a>
+  <a href="https://huggingface.co/spaces/Praneelpandey/SupportENV"><img src="assets/cards/supportenv.svg" width="49%" alt="SupportEnv: trains and grades AI agents on customer support triage"></a>
+  <a href="https://github.com/Praneelpandey/CORE-Centralised-Online-Redressal-Engine"><img src="assets/cards/core.svg" width="49%" alt="C.O.R.E.: routes citizen complaints and verifies them by AI voice call"></a>
+  <a href="https://github.com/Praneelpandey/Poltergeist-Debugger"><img src="assets/cards/poltergeist.svg" width="49%" alt="Poltergeist Debugger: AR puzzles where software bugs haunt your real desk"></a>
+  <a href="https://github.com/Praneelpandey/Traveloop-App"><img src="assets/cards/traveloop.svg" width="49%" alt="Traveloop: trips, budgets and documents in one Android app"></a>
 </p>
 
----
+Next up: an AR simulation where you assemble rockets block by block, for the Swift Student Challenge 2027.
 
-### 🐍 *Contribution Snake*  
+## Also recognised
 
-![Snake Animation](https://raw.githubusercontent.com/Praneelpandey/Praneelpandey/output/github-contribution-grid-snake.svg)
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/recognition-dark.svg"><img src="assets/recognition-light.svg" width="100%" alt="Smart India Hackathon 2026 national finalist. OpenEnv Hackathon, 92 out of 100. Google PromptWars, top 400. Google Big Code 2026, top 15,000."></picture></p>
 
-<img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%">
+I've competed in 15+ hackathons, been featured on Parul University's blog, and gone live on Radio Mirchi.
 
-<h3 align="center">
-  <img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/colored.png">
-</h3>
+## Tools I use
 
-----
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg"><img src="assets/stack-light.svg" width="100%" alt="Swift, Xcode, Kotlin, Compose, Flutter, React Native, Python, Java, C++, JavaScript, Three.js, Spring Boot, PostgreSQL, Firebase, Flask, Pydantic, Docker, Linux, GitHub Actions, Vercel, Hugging Face, Gemini"></picture></p>
 
-### Thanks for visiting my profile ! 🌟
+<details>
+<summary>Certifications</summary>
+<br>
+
+- Red Hat System Administration I (RH124)
+- AWS Academy Graduate
+- Oracle Certified AI Foundations Associate
+- C++ Essentials 1, Cisco Networking Academy
+- IT Specialist: JavaScript, HTML and CSS, Certiport
+
+</details>
+
+## My year in code
+
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/city-dark.svg"><img src="assets/city-light.svg" width="100%" alt="My GitHub contributions from the last year as a 3D city, taller on busier days"></picture></p>
+
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/snake-dark.svg"><img src="assets/snake-light.svg" width="100%" alt="A snake eating my GitHub contributions"></picture></p>
